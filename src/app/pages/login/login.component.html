@@ -1,0 +1,32 @@
+<section class="auth-page">
+  <div class="auth-card">
+    <div class="section-heading">
+      <p class="eyebrow">Admin access</p>
+      <h1>Login to manage enquiries</h1>
+      <p>Use your admin account to view enquiries and create services.</p>
+    </div>
+
+    <form class="form-card compact-form">
+      <label>
+        Email address
+        <input type="email" name="email" id="username" [(ngModel)]="loginobj.email" placeholder="admin&#64;example.com" />
+      </label>
+
+      <label>
+        Password
+        <input type="password" name="pwd" [(ngModel)]="loginobj.pwd" id="placeholder" placeholder="Enter password" />
+      </label>
+
+      <div class="form-row">
+        <label class="check-label">
+          <input type="checkbox" name="remember" />
+          Remember me
+        </label>
+
+        <a href="#">Forgot password?</a>
+      </div>
+
+      <button class="btn btn-primary full-width" type="button" (click)="onLogin()" >Login</button>
+    </form>
+  </div>
+</section>

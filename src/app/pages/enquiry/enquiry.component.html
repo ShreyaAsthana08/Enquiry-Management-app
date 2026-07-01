@@ -1,0 +1,84 @@
+<section class="page-section">
+  <div class="page-shell">
+    <div class="admin-header">
+      <div class="section-heading">
+        <p class="eyebrow">Admin dashboard</p>
+        <h1>All enquiries</h1>
+        <p>Review customer enquiries and check which service each request belongs to.</p>
+      </div>
+
+      <a class="btn btn-primary" routerLink="/service">Create service</a>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <span>Total enquiries</span>
+        <strong>{{ enquiries.length }}</strong>
+      </div>
+      <div class="stat-card">
+        <span>Open</span>
+        <strong>{{ openCount }}</strong>
+      </div>
+      <div class="stat-card">
+        <span>In progress</span>
+        <strong>{{ inProgressCount }}</strong>
+      </div>
+      <div class="stat-card">
+        <span>Closed</span>
+        <strong>{{ closedCount }}</strong>
+      </div>
+    </div>
+
+    <div class="table-card">
+      <div class="table-toolbar">
+        <h2>Recent enquiries</h2>
+      </div>
+
+      <div class="table-wrap" *ngIf="enquiries.length; else noEnquiries">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Customer</th>
+              <th>Contact</th>
+              <th>City</th>
+              <th>Service</th>
+              <th>Rate</th>
+              <th>Date</th>
+              <th>Message</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let enquiry of enquiries">
+              <td>{{ enquiry.enquiryId }}</td>
+              <td>{{ enquiry.customerName }}</td>
+              <td>
+                {{ enquiry.email }}<br />
+                {{ enquiry.mobileNo }}
+              </td>
+              <td>{{ enquiry.city || '—' }}</td>
+              <td>{{ enquiry.serviceName || enquiry.serviceId }}</td>
+              <td>{{ enquiry.rate || '—' }}</td>
+              <td>{{ enquiry.enquiryDate | date:'mediumDate' }}</td>
+              <td>{{ enquiry.message }}</td>
+              <td>
+                <span class="badge" [ngClass]="{
+                  'badge-open': enquiry.status === 'Open' || !enquiry.status,
+                  'badge-progress': enquiry.status === 'In progress',
+                  'badge-closed': enquiry.status === 'Closed'
+                }">
+                  {{ enquiry.status || 'Open' }}
+                </span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <ng-template #noEnquiries>
+        <p class="empty-state">No enquiries have been submitted yet.</p>
+      </ng-template>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,171 @@
+.page-shell.two-column {
+  display: grid;
+  grid-template-columns: minmax(280px, 1fr) 1.5fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.form-card,
+.table-card {
+  background: #fff;
+  border: 1px solid #e6e6ef;
+  border-radius: 24px;
+  padding: 1.8rem;
+  box-shadow: 0 12px 40px rgba(15, 23, 42, 0.04);
+}
+
+.section-heading {
+  margin-bottom: 1.5rem;
+}
+
+.section-heading .eyebrow {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #6b7280;
+  margin-bottom: 0.5rem;
+}
+
+.section-heading h1 {
+  margin: 0;
+  font-size: 1.75rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  color: #111827;
+}
+
+input[type='text'],
+input[type='number'],
+textarea {
+  width: 100%;
+  margin-top: 0.5rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid #d2d6dc;
+  border-radius: 16px;
+  background: #f9fafb;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+input[type='text']:focus,
+input[type='number']:focus,
+textarea:focus {
+  border-color: #7c3aed;
+  background: #fff;
+}
+
+textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.form-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.btn {
+  border-radius: 12px;
+  padding: 0.9rem 1.4rem;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-primary {
+  background: #3b82f6;
+  color: #fff;
+}
+
+.btn-secondary {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.btn-danger {
+  background: #ef4444;
+  color: #fff;
+}
+
+.table-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.services-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 720px;
+}
+
+.services-table th,
+.services-table td {
+  text-align: left;
+  padding: 0.875rem 1rem;
+  border-bottom: 1px solid #e5e7eb;
+  vertical-align: middle;
+}
+
+.services-table th {
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #6b7280;
+  font-weight: 700;
+}
+
+.services-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+.service-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.service-actions button {
+  width: 100%;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.badge-active {
+  background: #d1fae5;
+  color: #166534;
+}
+
+.badge-inactive {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+@media (max-width: 900px) {
+  .page-shell.two-column {
+    grid-template-columns: 1fr;
+  }
+
+  .services-table {
+    min-width: auto;
+    width: 100%;
+  }
+}

@@ -1,0 +1,161 @@
+[1m[33mComponent HMR has been enabled, see https://angular.dev/hmr for more info.[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Incomplete block "for". If you meant to write the @ character, you should use the "&#64;" HTML entity instead.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/new-enquiry/new-enquiry.component.html:68:4:
+[37m      68 │     [32m@for(let item of servicesList,$index)[37m
+         ╵     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component NewEnquiryComponent.
+
+    src/app/pages/new-enquiry/new-enquiry.component.ts:8:15:
+[37m      8 │   templateUrl: [32m'./new-enquiry.component.html'[37m,
+        ╵                [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Incomplete block "for". If you meant to write the @ character, you should use the "&#64;" HTML entity instead.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/new-enquiry/new-enquiry.component.html:68:4:
+[37m      68 │     [32m@for(let item of servicesList,$index)[37m
+         ╵     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component NewEnquiryComponent.
+
+    src/app/pages/new-enquiry/new-enquiry.component.ts:9:15:
+[37m      9 │   templateUrl: [32m'./new-enquiry.component.html'[37m,
+        ╵                [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2551: Property 'getAllServices' does not exist on type 'MasterService'. Did you mean 'getAllService'?[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/new-enquiry/new-enquiry.component.ts:32:19:
+[37m      32 │     this.masterSrv.[32mgetAllServices[37m().subscribe({
+         ╵                    [32m~~~~~~~~~~~~~~[0m
+
+  'getAllService' is declared here.
+
+    src/app/pages/service/master.service.ts:10:2:
+[37m      10 │   [32mgetAllService[37m() {
+         ╵   [32m~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'createNewService' does not exist on type 'MasterService'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/new-enquiry/new-enquiry.component.ts:43:19:
+[37m      43 │     this.masterSrv.[32mcreateNewService[37m(this.newEnquiryObj).subscribe({
+         ╵                    [32m~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Incomplete block "for". If you meant to write the @ character, you should use the "&#64;" HTML entity instead.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/new-enquiry/new-enquiry.component.html:68:4:
+[37m      68 │     [32m@for(let item of servicesList,$index)[37m
+         ╵     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component NewEnquiryComponent.
+
+    src/app/pages/new-enquiry/new-enquiry.component.ts:9:15:
+[37m      9 │   templateUrl: [32m'./new-enquiry.component.html'[37m,
+        ╵                [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2551: Property 'getAllServices' does not exist on type 'MasterService'. Did you mean 'getAllService'?[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/new-enquiry/new-enquiry.component.ts:32:19:
+[37m      32 │     this.masterSrv.[32mgetAllServices[37m().subscribe({
+         ╵                    [32m~~~~~~~~~~~~~~[0m
+
+  'getAllService' is declared here.
+
+    src/app/pages/service/master.service.ts:10:2:
+[37m      10 │   [32mgetAllService[37m() {
+         ╵   [32m~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'createNewService' does not exist on type 'MasterService'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/new-enquiry/new-enquiry.component.ts:43:19:
+[37m      43 │     this.masterSrv.[32mcreateNewService[37m(this.newEnquiryObj).subscribe({
+         ╵                    [32m~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Incomplete block "for". If you meant to write the @ character, you should use the "&#64;" HTML entity instead.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/new-enquiry/new-enquiry.component.html:68:4:
+[37m      68 │     [32m@for(let item of servicesList,$index)[37m
+         ╵     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component NewEnquiryComponent.
+
+    src/app/pages/new-enquiry/new-enquiry.component.ts:9:15:
+[37m      9 │   templateUrl: [32m'./new-enquiry.component.html'[37m,
+        ╵                [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Incomplete block "for". If you meant to write the @ character, you should use the "&#64;" HTML entity instead.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/new-enquiry/new-enquiry.component.html:68:4:
+[37m      68 │     [32m@for(let item of servicesList,$index)[37m
+         ╵     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component NewEnquiryComponent.
+
+    src/app/pages/new-enquiry/new-enquiry.component.ts:9:15:
+[37m      9 │   templateUrl: [32m'./new-enquiry.component.html'[37m,
+        ╵                [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Incomplete block "for". If you meant to write the @ character, you should use the "&#64;" HTML entity instead.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/pages/new-enquiry/new-enquiry.component.html:68:4:
+[37m      68 │     [32m@for(let item of servicesList,$index)[37m
+         ╵     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component NewEnquiryComponent.
+
+    src/app/pages/new-enquiry/new-enquiry.component.ts:9:15:
+[37m      9 │   templateUrl: [32m'./new-enquiry.component.html'[37m,
+        ╵                [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31mERROR Error: Component 'NewEnquiryComponent2' is not resolved:
+ - templateUrl: ./new-enquiry.component.html
+ - styleUrls: ["./new-enquiry.component.scss"]
+Did you run and wait for 'resolveComponentResources()'?
+    at NewEnquiryComponent2.get (eval at runInlinedModule (file:///C:/Users/Shreya_5875/Desktop/New%20folder%20(2)/enquiryApp/node_modules/@angular/build/node_modules/vite/dist/node/module-runner.js:1062:11), <anonymous>:22388:17)
+    at getComponentDef (eval at runInlinedModule (file:///C:/Users/Shreya_5875/Desktop/New%20folder%20(2)/enquiryApp/node_modules/@angular/build/node_modules/vite/dist/node/module-runner.js:1062:11), <anonymous>:3146:14)
+    at ViewContainerRef2.createComponent (eval at runInlinedModule (file:///C:/Users/Shreya_5875/Desktop/New%20folder%20(2)/enquiryApp/node_modules/@angular/build/node_modules/vite/dist/node/module-runner.js:1062:11), <anonymous>:13544:23)
+    at _RouterOutlet.activateWith (eval at runInlinedModule (file:///C:/Users/Shreya_5875/Desktop/New%20folder%20(2)/enquiryApp/node_modules/@angular/build/node_modules/vite/dist/node/module-runner.js:1062:11), <anonymous>:2056:31)
+    at ActivateRoutes.activateRoutes (eval at runInlinedModule (file:///C:/Users/Shreya_5875/Desktop/New%20folder%20(2)/enquiryApp/node_modules/@angular/build/node_modules/vite/dist/node/module-runner.js:1062:11), <anonymous>:2436:28)
+    at eval (eval at runInlinedModule (file:///C:/Users/Shreya_5875/Desktop/New%20folder%20(2)/enquiryApp/node_modules/@angular/build/node_modules/vite/dist/node/module-runner.js:1062:11), <anonymous>:2400:12)
+    at Array.forEach (<anonymous>)
+    at ActivateRoutes.activateChildRoutes (eval at runInlinedModule (file:///C:/Users/Shreya_5875/Desktop/New%20folder%20(2)/enquiryApp/node_modules/@angular/build/node_modules/vite/dist/node/module-runner.js:1062:11), <anonymous>:2399:25)
+    at ActivateRoutes.activate (eval at runInlinedModule (file:///C:/Users/Shreya_5875/Desktop/New%20folder%20(2)/enquiryApp/node_modules/@angular/build/node_modules/vite/dist/node/module-runner.js:1062:11), <anonymous>:2325:10)
+    at eval (eval at runInlinedModule (file:///C:/Users/Shreya_5875/Desktop/New%20folder%20(2)/enquiryApp/node_modules/@angular/build/node_modules/vite/dist/node/module-runner.js:1062:11), <anonymous>:2304:120)[39m[22m
+[1m[31mERROR Error: Component 'NewEnquiryComponent2' is not resolved:
+ - templateUrl: ./new-enquiry.component.html
+ - styleUrls: ["./new-enquiry.component.scss"]
+Did you run and wait for 'resolveComponentResources()'?
+    at NewEnquiryComponent2.get (eval at runInlinedModule (file:///C:/Users/Shreya_5875/Desktop/New%20folder%20(2)/enquiryApp/node_modules/@angular/build/node_modules/vite/dist/node/module-runner.js:1062:11), <anonymous>:22388:17)
+    at getComponentDef (eval at runInlinedModule (file:///C:/Users/Shreya_5875/Desktop/New%20folder%20(2)/enquiryApp/node_modules/@angular/build/node_modules/vite/dist/node/module-runner.js:1062:11), <anonymous>:3146:14)
+    at ViewContainerRef2.createComponent (eval at runInlinedModule (file:///C:/Users/Shreya_5875/Desktop/New%20folder%20(2)/enquiryApp/node_modules/@angular/build/node_modules/vite/dist/node/module-runner.js:1062:11), <anonymous>:13544:23)
+    at _RouterOutlet.activateWith (eval at runInlinedModule (file:///C:/Users/Shreya_5875/Desktop/New%20folder%20(2)/enquiryApp/node_modules/@angular/build/node_modules/vite/dist/node/module-runner.js:1062:11), <anonymous>:2056:31)
+    at ActivateRoutes.activateRoutes (eval at runInlinedModule (file:///C:/Users/Shreya_5875/Desktop/New%20folder%20(2)/enquiryApp/node_modules/@angular/build/node_modules/vite/dist/node/module-runner.js:1062:11), <anonymous>:2436:28)
+    at eval (eval at runInlinedModule (file:///C:/Users/Shreya_5875/Desktop/New%20folder%20(2)/enquiryApp/node_modules/@angular/build/node_modules/vite/dist/node/module-runner.js:1062:11), <anonymous>:2400:12)
+    at Array.forEach (<anonymous>)
+    at ActivateRoutes.activateChildRoutes (eval at runInlinedModule (file:///C:/Users/Shreya_5875/Desktop/New%20folder%20(2)/enquiryApp/node_modules/@angular/build/node_modules/vite/dist/node/module-runner.js:1062:11), <anonymous>:2399:25)
+    at ActivateRoutes.activate (eval at runInlinedModule (file:///C:/Users/Shreya_5875/Desktop/New%20folder%20(2)/enquiryApp/node_modules/@angular/build/node_modules/vite/dist/node/module-runner.js:1062:11), <anonymous>:2325:10)
+    at eval (eval at runInlinedModule (file:///C:/Users/Shreya_5875/Desktop/New%20folder%20(2)/enquiryApp/node_modules/@angular/build/node_modules/vite/dist/node/module-runner.js:1062:11), <anonymous>:2304:120)[39m[22m
+[1m[31mERROR Error: Component 'NewEnquiryComponent2' is not resolved:
+ - templateUrl: ./new-enquiry.component.html
+ - styleUrls: ["./new-enquiry.component.scss"]
+Did you run and wait for 'resolveComponentResources()'?
+    at NewEnquiryComponent2.get (eval at runInlinedModule (file:///C:/Users/Shreya_5875/Desktop/New%20folder%20(2)/enquiryApp/node_modules/@angular/build/node_modules/vite/dist/node/module-runner.js:1062:11), <anonymous>:22388:17)
+    at getComponentDef (eval at runInlinedModule (file:///C:/Users/Shreya_5875/Desktop/New%20folder%20(2)/enquiryApp/node_modules/@angular/build/node_modules/vite/dist/node/module-runner.js:1062:11), <anonymous>:3146:14)
+    at ViewContainerRef2.createComponent (eval at runInlinedModule (file:///C:/Users/Shreya_5875/Desktop/New%20folder%20(2)/enquiryApp/node_modules/@angular/build/node_modules/vite/dist/node/module-runner.js:1062:11), <anonymous>:13544:23)
+    at _RouterOutlet.activateWith (eval at runInlinedModule (file:///C:/Users/Shreya_5875/Desktop/New%20folder%20(2)/enquiryApp/node_modules/@angular/build/node_modules/vite/dist/node/module-runner.js:1062:11), <anonymous>:2056:31)
+    at ActivateRoutes.activateRoutes (eval at runInlinedModule (file:///C:/Users/Shreya_5875/Desktop/New%20folder%20(2)/enquiryApp/node_modules/@angular/build/node_modules/vite/dist/node/module-runner.js:1062:11), <anonymous>:2436:28)
+    at eval (eval at runInlinedModule (file:///C:/Users/Shreya_5875/Desktop/New%20folder%20(2)/enquiryApp/node_modules/@angular/build/node_modules/vite/dist/node/module-runner.js:1062:11), <anonymous>:2400:12)
+    at Array.forEach (<anonymous>)
+    at ActivateRoutes.activateChildRoutes (eval at runInlinedModule (file:///C:/Users/Shreya_5875/Desktop/New%20folder%20(2)/enquiryApp/node_modules/@angular/build/node_modules/vite/dist/node/module-runner.js:1062:11), <anonymous>:2399:25)
+    at ActivateRoutes.activate (eval at runInlinedModule (file:///C:/Users/Shreya_5875/Desktop/New%20folder%20(2)/enquiryApp/node_modules/@angular/build/node_modules/vite/dist/node/module-runner.js:1062:11), <anonymous>:2325:10)
+    at eval (eval at runInlinedModule (file:///C:/Users/Shreya_5875/Desktop/New%20folder%20(2)/enquiryApp/node_modules/@angular/build/node_modules/vite/dist/node/module-runner.js:1062:11), <anonymous>:2304:120)[39m[22m

@@ -1,0 +1,97 @@
+<section class="page-section">
+  <div class="page-shell two-column align-start">
+    <form class="form-card" (ngSubmit)="onSaveService()">
+      <div class="section-heading">
+        <p class="eyebrow">Service setup</p>
+        <h1>{{ editMode ? 'Update service' : 'Create service' }}</h1>
+        <p>Add the services that customers can select while submitting enquiries.</p>
+      </div>
+
+      <label>
+        Service name
+        <input
+          type="text"
+          name="serviceName"
+          [(ngModel)]="serviceObj.serviceName"
+          placeholder="Example: Web Development"
+          required
+        />
+      </label>
+
+      <label>
+        Rate
+        <input
+          type="number"
+          name="rate"
+          [(ngModel)]="serviceObj.rate"
+          placeholder="Enter service rate"
+        />
+      </label>
+
+      <label>
+        Description
+        <textarea
+          name="description"
+          rows="5"
+          [(ngModel)]="serviceObj.description"
+          placeholder="Write a short description of this service"
+        ></textarea>
+      </label>
+
+      <label>
+        <input type="checkbox" name="isActive" [(ngModel)]="serviceObj.isActive" />
+        Active service
+      </label>
+
+      <div class="form-actions">
+        <button class="btn btn-primary" type="submit">{{ editMode ? 'Update service' : 'Save service' }}</button>
+        <button class="btn btn-secondary" type="button" *ngIf="editMode" (click)="onCancel()">Cancel</button>
+      </div>
+    </form>
+
+    <div class="table-card">
+      <div class="table-toolbar">
+        <h2>Available services</h2>
+        <a class="btn btn-secondary" routerLink="/">View customer form</a>
+      </div>
+
+      <table *ngIf="services.length; else noServices" class="services-table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Description</th>
+            <th>Rate</th>
+            <th>Created</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let service of services">
+            <td>{{ service.serviceId }}</td>
+            <td>{{ service.serviceName }}</td>
+            <td>{{ service.description || '—' }}</td>
+            <td>{{ service.rate || '—' }}</td>
+            <td>{{ service.createDate ? (service.createDate | date:'mediumDate') : '—' }}</td>
+            <td>
+              <span class="badge" [ngClass]="service.isActive ? 'badge-active' : 'badge-inactive'">
+                {{ service.isActive ? 'Active' : 'Inactive' }}
+              </span>
+            </td>
+            <td>
+              <div class="service-actions">
+                <button class="btn btn-secondary" type="button" (click)="onEditService(service)">Edit</button>
+                <button class="btn btn-danger" type="button" (click)="onDeleteService(service)">Delete</button>
+              </div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <ng-template #noServices>
+        <p>No services available yet.</p>
+      </ng-template>
+    </div>
+  </div>
+</section>

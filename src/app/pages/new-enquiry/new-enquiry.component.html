@@ -1,0 +1,106 @@
+
+
+<section class="hero-section">
+  <div class="page-shell hero-grid">
+    <div class="hero-content">
+      <p class="eyebrow">Service enquiry</p>
+      <h1>Tell us what service you need.</h1>
+      <p class="hero-text">
+        Submit your enquiry and our admin team will review the request, assign it
+        to the right service, and contact you with the next steps.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#enquiry-form">Submit enquiry</a>
+        <a class="btn btn-secondary" href="/login">Admin login</a>
+      </div>
+    </div>
+
+    <div class="hero-panel" aria-label="Enquiry process summary">
+      <div class="metric">
+        <strong>01</strong>
+        <span>Select service</span>
+      </div>
+      <div class="metric">
+        <strong>02</strong>
+        <span>Share details</span>
+      </div>
+      <div class="metric">
+        <strong>03</strong>
+        <span>Get a response</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page-section">
+  <div class="page-shell two-column">
+    <form id="enquiry-form" class="form-card">
+      <div class="section-heading">
+        <p class="eyebrow">Customer form</p>
+        <h2>New enquiry</h2>
+        <p>Fill in the details below so the admin can follow up quickly.</p>
+      </div>
+
+      <div class="form-grid">
+        <label>
+          Full name
+          <input type="text" [(ngModel)]="newEnquiryObj.customerName" name="customerName" placeholder="Enter your name" />
+        </label>
+
+        <label>
+          Mobile number
+          <input type="tel" [(ngModel)]="newEnquiryObj.mobileNo" name="mobileNumber" placeholder="Enter mobile number" />
+        </label>
+
+        <label>
+          Email address
+          <input type="email" [(ngModel)]="newEnquiryObj.email" name="email" placeholder="Enter email address" />
+        </label>
+
+        <label>
+          Required service
+          <select [(ngModel)]="newEnquiryObj.serviceId" name="serviceId">
+            <option value="" disabled selected>Select a service</option>
+            <option *ngFor="let s of servicesList" [value]="s.serviceId">
+              {{ s.serviceName }}
+            </option>
+          </select>
+        </label>
+
+        <label>
+          Preferred date
+          <input type="date" [(ngModel)]="newEnquiryObj.enquiryDate" name="enquiryDate" />
+        </label>
+
+        <label class="full-width">
+          Enquiry message
+        
+          <textarea
+            [(ngModel)]="newEnquiryObj.message"
+            name="message"
+            rows="5"
+            placeholder="Write your requirement, preferred time, budget, or any other detail"
+          ></textarea>
+        </label>
+      </div>
+
+      <button class="btn btn-primary" type="button" (click)="onSaveEnquiry()">Submit enquiry</button>
+    </form>
+
+    <aside class="info-panel">
+      <p class="eyebrow">Why submit here</p>
+      <h2>One place for every customer request.</h2>
+      <p>
+        Each enquiry is linked with a service, which makes it easier for the
+        admin team to filter, track, and respond to customers.
+      </p>
+
+      <ul class="feature-list">
+        <li>Choose the service related to your enquiry.</li>
+        <li>Send contact details for faster follow-up.</li>
+        <li>Admin can view all enquiries from the dashboard.</li>
+      </ul>
+    </aside>
+  </div>
+</section>
